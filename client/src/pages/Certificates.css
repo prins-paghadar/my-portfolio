@@ -3,6 +3,7 @@
   display: flex;
   justify-content: center;
   color: #f9fafb;
+  min-height: calc(100vh - 120px);
 }
 
 .cert-wrapper {
@@ -119,4 +120,59 @@
 .cert-view-btn:hover {
   background: #1d4ed8;
   transform: translateY(-1px);
+}
+
+
+@media (max-width: 768px) {
+  .cert-page {
+    padding: 40px 15px;
+  }
+
+  .cert-wrapper {
+    padding: 24px 16px;
+  }
+
+  .cert-header h1 {
+    font-size: 26px;
+  }
+
+  .cert-emoji {
+    font-size: 22px;
+  }
+
+  .cert-subtitle {
+    font-size: 14px;
+  }
+
+  .cert-filters {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .cert-filters button {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .cert-header h1 {
+    font-size: 22px;
+  }
+
+  .cert-image-wrapper img {
+    height: 120px;
+  }
+
+  .cert-info h3 {
+    font-size: 14px;
+  }
+
+  .cert-meta {
+    font-size: 12px;
+  }
 }

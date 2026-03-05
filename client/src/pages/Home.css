@@ -4,8 +4,9 @@
   justify-content: center;
   background: linear-gradient(to right, #0f172a, #1e293b);
   color: white;
-  padding: 80px;
+  padding: 80px 40px;
   gap: 60px;
+  min-height: calc(100vh - 60px);
 }
 
 .hero-image img {
@@ -107,4 +108,86 @@
 .social-icons a:hover {
   transform: scale(1.2);
   color: white;
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 30px;
+    min-height: auto;
+  }
+
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .hero-text h3 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .tags {
+    justify-content: center;
+  }
+
+  .tags span {
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+
+  .info-cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .info-card {
+    min-width: 100%;
+    font-size: 14px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-container {
+    padding: 30px 15px;
+  }
+
+  .hero-image img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero-text h1 {
+    font-size: 22px;
+  }
+
+  .hero-text h3 {
+    font-size: 14px;
+  }
+
+  .tags span {
+    font-size: 11px;
+    padding: 4px 10px;
+  }
+
+  .info-card {
+    font-size: 12px;
+    min-height: 50px;
+    padding: 8px;
+  }
+
+  .social-icons {
+    font-size: 18px;
+    gap: 12px;
+  }
 }

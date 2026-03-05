@@ -33,43 +33,50 @@ function Contact() {
   };
 
   return (
-     <section id="contact" className="contact">
-     <section className="contact-container">
+    <div className="contact-container">
       <h1 className="contact-title">Let's Connect & Collaborate 🤝</h1>
       <p className="contact-subtitle">
-        Whether it's a new project, a collaboration, or just to say hi — I’d love to hear from you!
+        Whether it's a new project, a collaboration, or just to say hi — I'd love to hear from you!
       </p>
 
       {/* Social Icons */}
       <div className="contact-icons">
-        <a href="https://github.com/" target="_blank"><FaGithub /></a>
-        <a href="https://linkedin.com/" target="_blank"><FaLinkedin /></a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer"><FaGithub /></a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer"><FaLinkedin /></a>
         <a href="mailto:prinspaghadar20@gmail.com"><FaEnvelope /></a>
-        <a href="https://wa.me/917863082805" target="7863082805"><FaWhatsapp /></a>
-        <a href="https://instagram.com/" target="_blank"><FaInstagram /></a>
-        <a href="https://facebook.com/" target="_blank"><FaFacebook /></a>
+        <a href="https://wa.me/917863082805" target="_blank" rel="noopener noreferrer"><FaWhatsapp /></a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer"><FaFacebook /></a>
       </div>
-       <h2>Contact Me</h2>
-  </section>
-     
-      <form onSubmit={handleSubmit}>
-        <input name="name" placeholder="Name" onChange={handleChange} required />
+
+      <h2>Contact Me</h2>
+     <br/>
+      <form className="contact-form" onSubmit={handleSubmit}>
+        <input 
+          name="name" 
+          placeholder="Name" 
+          value={form.name}
+          onChange={handleChange} 
+          required 
+        />
         <input
           name="email"
           type="email"
           placeholder="Email"
+          value={form.email}
           onChange={handleChange}
           required
         />
         <textarea
           name="message"
           placeholder="Message"
+          value={form.message}
           onChange={handleChange}
           required
         />
-        <button type="submit">Send</button>
+        <button type="submit">Send Message</button>
       </form>
-    </section>
+    </div>
   );
 }
 

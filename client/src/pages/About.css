@@ -3,6 +3,7 @@
   margin: auto;
   padding: 60px 20px;
   color: white;
+  min-height: calc(100vh - 120px);
 }
 
 .about-header {
@@ -68,9 +69,26 @@ p {
   line-height: 1.6;
 }
 @media (max-width: 768px) {
+  .about-container {
+    padding: 40px 15px;
+  }
+
   .about-header {
     flex-direction: column;
     text-align: center;
+  }
+
+  .about-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .intro-text {
+    font-size: 16px;
   }
 
   .edu-cards {
@@ -81,5 +99,28 @@ p {
   .edu-card {
     width: 100%;
     min-width: unset;
+  }
+
+  .skill-tags span {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .intro-text {
+    font-size: 14px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .edu-card {
+    padding: 15px;
   }
 }

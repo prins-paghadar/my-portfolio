@@ -9,9 +9,9 @@ export default function Navbar() {
         <Link to="/about">About</Link>
         <Link to="/projects">Projects</Link>
         <Link to="/skills">Skills</Link>
+        <Link to="/resume">Resume</Link>
         <Link to="/certificates">Certificates</Link>
-         <Link to="/contact">Contact</Link>
-
+        <Link to="/contact">Contact</Link>
       </div>
     </nav>
   );

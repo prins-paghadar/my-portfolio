@@ -4,6 +4,7 @@
   padding: 60px 20px;
   color: white;
   text-align: center;
+  min-height: calc(100vh - 120px);
 }
 
 .skills-title {
@@ -59,7 +60,39 @@
 
 /* Responsive */
 @media (max-width: 768px) {
+  .skills-container {
+    padding: 40px 15px;
+  }
+
+  .skills-title {
+    font-size: 28px;
+  }
+
+  .skills-grid {
+    gap: 15px;
+  }
+
   .skill-card {
     width: 100%;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills-title {
+    font-size: 24px;
+  }
+
+  .skills-subtitle {
+    font-size: 14px;
+  }
+
+  .skill-card {
+    padding: 15px;
+  }
+
+  .skill-tags span {
+    font-size: 12px;
+    padding: 5px 10px;
   }
 }

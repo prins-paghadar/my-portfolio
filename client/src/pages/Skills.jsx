@@ -40,9 +40,11 @@ export default function Skills() {
           <div className="skill-tags">
             <span>Linux</span>
             <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Terraform</span>
             <span>CI/CD</span>
             <span>Git & GitHub</span>
-            <span>Shell Scripting </span>
+            <span>Shell Scripting</span>
           </div>
         </div>
 

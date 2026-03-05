@@ -32,12 +32,20 @@ body {
   font-weight: 600;
 }
 
+.navbar div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
 .navbar a {
-  margin-left: 25px;
+  margin-left: 15px;
   color: #cbd5e1;
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s ease;
+  white-space: nowrap;
 }
 
 .navbar a:hover {
@@ -152,12 +160,23 @@ footer {
 @media(max-width: 768px) {
   .navbar {
     flex-direction: column;
-    padding: 15px;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .navbar h2 {
+    font-size: 20px;
+  }
+
+  .navbar div {
+    justify-content: center;
+    width: 100%;
   }
 
   .navbar a {
-    margin-left: 10px;
-    display: inline-block;
+    margin-left: 5px;
+    margin-right: 5px;
+    font-size: 14px;
   }
 
   .hero h1 {
@@ -166,5 +185,24 @@ footer {
 
   section {
     padding: 40px 20px;
+  }
+}
+
+@media(max-width: 480px) {
+  .navbar h2 {
+    font-size: 18px;
+  }
+
+  .navbar a {
+    font-size: 12px;
+    padding: 5px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .hero p {
+    font-size: 14px;
   }
 }

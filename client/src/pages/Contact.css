@@ -4,6 +4,7 @@
   max-width: 800px;
   margin: auto;
   color: white;
+  min-height: calc(100vh - 120px);
 }
 
 .contact-title {
@@ -80,9 +81,26 @@
   transform: scale(1.05);
 }
 @media (max-width: 768px) {
+  .contact-container {
+    padding: 40px 15px;
+  }
+
+  .contact-title {
+    font-size: 26px;
+  }
+
+  .contact-subtitle {
+    font-size: 14px;
+  }
+
   .contact-icons {
     flex-wrap: wrap;
     gap: 15px;
+  }
+
+  .contact-icons a {
+    font-size: 24px;
+    padding: 10px;
   }
 
   .contact-form {
@@ -92,5 +110,25 @@
   .contact-form input,
   .contact-form textarea {
     width: 100%;
+    font-size: 14px;
+  }
+
+  .contact-form button {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-title {
+    font-size: 22px;
+  }
+
+  .contact-subtitle {
+    font-size: 13px;
+  }
+
+  .contact-icons a {
+    font-size: 20px;
+    padding: 8px;
   }
 }
